@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 📚 BookHub
 
 BookHub is a modern, feature-rich Flutter application designed for book lovers, readers, and authors. It provides a seamless e-reader experience with cloud synchronization, user authentication, and a rich library of categorized books.
@@ -37,7 +36,7 @@ lib/
 ├── Controller/       # GetX controllers (Auth, Book, PDF, Splash)
 ├── Models/           # Data models (BookModel)
 ├── Pages/            # Screen views (Home, BookDetails, BookPages, Profile, AddNewBook, Splash, Welcome)
-└── main.java / dart  # App entry point & Firebase initialization
+└── main.dart         # App entry point & Firebase initialization
 ```
 
 ---
@@ -76,6 +75,3 @@ lib/
 ## 📄 License
 
 This project is private and intended for demonstration purposes.
-=======
-# book_hub
->>>>>>> f1252f2a56431da9afc2bf23938d71b52d2516df
